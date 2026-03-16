@@ -1,0 +1,85 @@
+Actúa como un **desarrollador front-end especializado en infografías interactivas y visualizaciones educativas animadas**.
+
+Necesito recrear un **mapa del ecosistema solar de una clínica** como una **infografía interactiva ilustrada**, similar a una **infografía educativa**, no como un dashboard técnico.
+
+IMPORTANTE:
+El diseño debe parecerse más a **una infografía visual con ilustraciones** (hospital, paneles solares, sol, inversores, áreas del hospital, personas), como un **diagrama explicativo**, no como un panel oscuro de monitoreo.
+
+Referencia visual:
+Una infografía donde se ve:
+
+* Un edificio de clínica con **paneles solares en el techo**
+* El **sol enviando radiación**
+* **Inversores conectados**
+* **Áreas del hospital** (urgencias, laboratorio, consultorios, administración)
+* **Flujos de energía representados con flechas**
+* **Flujos de datos hacia un panel de monitoreo**
+
+Requisitos técnicos:
+
+1. Usar **SVG ilustrado** para construir la infografía.
+2. El estilo debe ser **vectorial, limpio y educativo**, similar a una infografía académica.
+3. Usar **colores claros y amigables** (azules, verdes, amarillos).
+4. Los elementos deben incluir:
+
+   * Sol
+   * Paneles solares sobre el edificio
+   * Inversores
+   * Panel de monitoreo
+   * Áreas del hospital
+   * Personas involucradas en la gestión
+
+Interactividad:
+
+Cuando el usuario pase el cursor sobre elementos:
+
+Paneles solares
+Mostrar:
+
+* energía generada
+* eficiencia
+* temperatura
+
+Inversores
+Mostrar:
+
+* conversión de energía
+* estado del equipo
+
+Áreas del hospital
+Mostrar:
+
+* consumo energético
+* tipo de carga (crítica / no crítica)
+
+Animaciones necesarias:
+
+* Animación del **sol enviando energía a los paneles**
+* Flechas animadas mostrando el **flujo de energía**
+* Animación del **flujo de datos hacia el panel de monitoreo**
+* Elementos que se iluminen cuando estén activos
+
+Estilo visual:
+
+Debe parecerse a:
+
+* una **infografía científica**
+* un **diagrama educativo animado**
+* un **mapa conceptual visual**
+
+NO debe parecer:
+
+* un dashboard oscuro
+* una interfaz de centro de control
+* un panel de monitoreo industrial
+
+Tecnología:
+
+Construirlo usando:
+
+* SVG para las ilustraciones
+* CSS animations
+* JavaScript para las interacciones
+* tooltips interactivos
+
+El resultado debe ser una **infografía interactiva animada que explique visualmente cómo funciona el ecosistema solar de la clínica**.
